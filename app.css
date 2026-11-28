@@ -63,7 +63,7 @@ svg { stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round
 .slide .orig { font-family: var(--serif); font-size: calc(var(--verse) * .72); line-height: 1.6; color: var(--accent); margin: 0 0 4px; letter-spacing: .04em; }
 .slide .orig:lang(pi) { font-family: var(--font); font-size: 15px; letter-spacing: 0; color: var(--muted); font-style: italic; }
 .slide .reading { font-size: calc(var(--verse) * .62); font-weight: 600; line-height: 1.6; color: var(--text); opacity: .8; margin: 0 0 4px; }
-.slide .label-ko { font-size: 12px; font-weight: 700; color: var(--muted); margin: 14px 0 6px; letter-spacing: .04em; }
+.slide .label-ko { font-size: 14px; font-weight: 700; color: var(--muted); margin: 14px 0 6px; letter-spacing: .04em; }
 .slide .label-ko:first-child { margin-top: 0; }
 .grid-books.one { grid-template-columns: 1fr; }
 .grid-books.ch { grid-template-columns: repeat(2, 1fr); }
@@ -98,7 +98,7 @@ svg { stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round
 .burst svg { width: 100%; height: 100%; fill: currentColor; stroke: none; }
 @keyframes burst { 0% { transform: scale(.3); opacity: 0 } 25% { transform: scale(1.1); opacity: 1 } 70% { transform: scale(1); opacity: 1 } 100% { transform: scale(1.3) translateY(-20px); opacity: 0 } }
 
-.hint { position: absolute; left: 0; right: 0; bottom: 12px; text-align: center; color: var(--muted); font-size: 13px; font-weight: 600;
+.hint { position: absolute; left: 0; right: 0; bottom: 12px; text-align: center; color: #a3aaba; font-size: 14px; font-weight: 600;
   pointer-events: none; transition: opacity .4s; }
 .hint.gone { opacity: 0; }
 
@@ -227,3 +227,6 @@ textarea { width: 100%; min-height: 140px; line-height: 1.6; resize: vertical; }
 .btn.big { width: 100%; font-size: 19px; padding: 16px 18px; border-radius: 14px; }
 .steps { margin: 6px 0 0; padding-left: 22px; font-size: 18px; line-height: 1.9; }
 .steps b { color: var(--warn); }
+
+/* 채움형 아이콘(합장) */
+svg.ph { fill: currentColor; stroke: none; }
