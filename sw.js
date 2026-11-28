@@ -1,6 +1,6 @@
 // Offline cache: app shell + sutra text. Bump VERSION when files change.
-const VERSION = 'handeung-v3';
-const FILES = ['./', 'index.html', 'app.css', 'app.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'icon-180.png', 'og.jpg', 'privacy.html', 'data/content.json'];
+const VERSION = 'handeung-v4';
+const FILES = ['./', 'index.html', 'app.css', 'app.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'icon-180.png', 'og.jpg', 'privacy.html', 'LICENSES.txt', 'data/content.json'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 // content.json: network first (weekly additions), everything else cache first
