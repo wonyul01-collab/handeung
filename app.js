@@ -736,6 +736,7 @@ async function boot() {
   if (gq != null) { setMode('seq', gq); showGift((qp.get('from') || '').slice(0, 12), gq); }
   else if (gh != null) setMode('seq', gh);
   else setMode(S.mode === 'saved' ? 'seq' : S.mode);
+  window.addEventListener('hashchange', () => { const g = parse(location.hash.replace(/^#v/, '')); if (g != null) jump(g); });
   stage.focus({ preventScroll: true });
 }
 document.addEventListener('visibilitychange', () => { if (document.hidden && DATA) saveNow(); });
